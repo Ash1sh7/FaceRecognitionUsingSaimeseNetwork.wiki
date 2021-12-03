@@ -53,6 +53,12 @@
  ##  > face-data-preparation.py  (create x_file and y_file in dataset\numpy)(Siamese Network)
 
 
+![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/2021-12-02%20(21).png)
+
+
+![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/2021-12-02%20(22).png)
+
+
 ![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/2021-12-02%20(32).png)
 
 
