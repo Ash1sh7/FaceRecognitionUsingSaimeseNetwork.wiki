@@ -23,4 +23,4 @@ Next, find i such that the distance of featVec_i from featVec_1 is minimum and t
 (8)App
 (app.py)
 Test in your web browser using the Flask app!
-[https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/IMAGE%2010.jpg](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/IMAGE%2010.jpg)
+![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/IMAGE%2010.jpg)
