@@ -46,21 +46,25 @@
 ![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/2021-12-02%20(31).png)
 
 
- ##  > face-data-preparation.py  (create x_file and y_file in dataset\numpy)
+ ##  > face-data-preparation.py  (create x_file and y_file in dataset\numpy)(Siamese Network)
 
 
 ![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/2021-12-02%20(32).png)
 
 
 
- ##  > run face-train.py  
+ ##  > run face-train.py  (Trains the model using Siamese Network)
 
 
 
-##   >run face-prediction.py
+![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/2021-12-03.png)
 
 
-##   >run app.py
+
+##   >run face-prediction.py (Prediction is done with the help of Siamese Network)
+
+
+##   >run app.py (Using Flask)
 
 
 
@@ -69,4 +73,19 @@
 
 
 ## copy the host link and paste it in the web.
+
+
+![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/2021-12-02%20(8).png)
+
+
+![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/2021-12-02%20(10).png)
+
+
+![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/2021-12-02%20(11).png)
+
+
+![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/2021-12-02%20(12).png)
+
+
+
 
