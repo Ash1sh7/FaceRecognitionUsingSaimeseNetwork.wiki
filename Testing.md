@@ -30,10 +30,10 @@
 
 ![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/WhatsApp%20Image%202021-12-02%20at%206.13.22%20PM.jpeg)
 
-Running face-prediction.py
+**__Running face-prediction.py__**
 
 
-**### ## # Tensorboard Results**
+### # # Tensorboard Results
 
 ![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/WhatsApp%20Image%202021-12-02%20at%207.49.47%20PM.jpeg)
 
