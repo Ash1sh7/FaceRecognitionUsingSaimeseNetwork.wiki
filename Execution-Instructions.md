@@ -1,1 +1,72 @@
-Welcome to the FaceRecognitionUsingSaimeseNetwork wiki!
+## 1. Download the code from GitHub Repository.
+
+
+
+## 2. Then delete the simple_images folder(when you run __data-downloading.py__ it creates a simple_images Folder with celebrity images). Then delete the images present in dataset\faces and dataset\gray_faces(which gets created when you run __face-extraction.py__ and __convert-to-gray.py__) and the files in dataset\numpy(Creates when you run __data-preparation.py__).
+
+
+## 3. Steps to Run the code:
+
+  ## > data-downloading.py  (Creates a folder simple_images with celebrities)
+
+
+![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/2021-12-02%20(23).png)
+
+
+![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/2021-12-02%20(23).png)
+
+
+![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/2021-12-02%20(25).png)
+
+
+
+ ##  > face-extraction.py   (Creates extracted face images in dataset\faces)
+
+
+
+![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/2021-12-02%20(26).png)
+
+
+![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/2021-12-02%20(27).png)
+
+
+![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/2021-12-02%20(28).png)
+
+
+
+##   > convert-to-gray.py   (Creates gray face images in dataset\gray_faces)
+
+
+![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/2021-12-02%20(29).png)
+
+
+![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/2021-12-02%20(30).png)
+
+
+![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/2021-12-02%20(31).png)
+
+
+ ##  > face-data-preparation.py  (create x_file and y_file in dataset\numpy)
+
+
+![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/2021-12-02%20(32).png)
+
+
+
+ ##  > run face-train.py  
+
+
+
+##   >run face-prediction.py
+
+
+##   >run app.py
+
+
+
+![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/2021-12-02%20(7).png)
+
+
+
+## copy the host link and paste it in the web.
+
