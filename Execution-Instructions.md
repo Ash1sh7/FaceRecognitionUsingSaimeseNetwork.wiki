@@ -2,6 +2,10 @@
 
 
 
+![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/2021-12-03.png)
+
+
+
 ## 2. Then delete the simple_images folder(when you run __data-downloading.py__ it creates a simple_images Folder with celebrity images). Then delete the images present in dataset\faces and dataset\gray_faces(which gets created when you run __face-extraction.py__ and __convert-to-gray.py__) and the files in dataset\numpy(Creates when you run __data-preparation.py__).
 
 
@@ -56,12 +60,28 @@
  ##  > run face-train.py  (Trains the model using Siamese Network)
 
 
+![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/WhatsApp%20Image%202021-12-02%20at%209.11.58%20PM%20(2).jpeg)
 
-![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/2021-12-03.png)
+
+![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/WhatsApp%20Image%202021-12-02%20at%209.11.58%20PM%20(3).jpeg)
+
+
+![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/WhatsApp%20Image%202021-12-02%20at%206.13.23%20PM.jpeg)
+
+
+![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/WhatsApp%20Image%202021-12-02%20at%206.13.22%20PM.jpeg)
 
 
 
 ##   >run face-prediction.py (Prediction is done with the help of Siamese Network)
+
+
+![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/WhatsApp%20Image%202021-12-02%20at%209.11.58%20PM%20(1).jpeg)
+
+
+![](https://github.com/Ash1sh7/FaceRecognitionUsingSaimeseNetwork/blob/main/wiki_images/WhatsApp%20Image%202021-12-02%20at%209.11.58%20PM.jpeg)
+
+
 
 
 ##   >run app.py (Using Flask)
